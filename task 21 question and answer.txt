@@ -1,0 +1,31 @@
+TypeScript Write-up
+
+ 1. What is the difference between an interface and a type in TypeScript? When do you use each?
+
+	I use interface to define the structure of objects like `Expense` and `User`. I use **type** for union types like `Category`, where I need to allow only specific values.
+
+
+
+ 2. What does the `?` symbol mean in an interface property? Give an example from your code.
+
+	The `?` symbol means the property is **optional**. In my project, I used:
+
+
+	id?: number;
+
+
+This means an expense can be created without an `id`, and the ID can be added later.
+
+
+
+
+ 3. What is a generic in TypeScript? Explain `useLocalStorage<T>` in your own words — what does `<T>` do?
+
+	A generic makes a function reusable for different data types. In `useLocalStorage<T>`, `<T>` tells TypeScript what type of data is stored, like `Expense[]` or `User[]`, so the hook works safely with different data.
+
+
+
+
+ 4. Give one real example from your code where TypeScript caught an error that JavaScript would have silently missed.
+
+	While working on `ExpenseCard`, I passed an `Expense` object instead of a `number` ID to the `onDelete` function. TypeScript showed a type mismatch error immediately, which helped me fix it before running the project.

@@ -1,0 +1,51 @@
+Task 21 – Introduction to TypeScript in React
+
+Title:
+
+	Expense Tracker using React + TypeScript
+
+Purpose:
+
+	The purpose of this task was to learn how to use TypeScript in a React application. I learned how to create type-safe components, define interfaces and types, use generics, and reduce runtime errors by catching mistakes during development.
+
+Technologies Used:
+
+* React
+* TypeScript
+* Vite
+* React Router DOM
+* CSS
+* LocalStorage
+* Lucide React (Icons)
+
+What I Implemented:
+
+* User Registration and Login
+* Protected Routes
+* Add Expense
+* Edit Expense
+* Delete Expense
+* Expense Cards
+* Category Filter
+* Time Filter (All, Today, Week, Month)
+* Summary Statistics
+* Dark/Light Theme
+* Profile Page
+* Navigation Bar
+* Notification Bell
+* Toast Notifications
+* Data Storage using LocalStorage
+
+What I Learned / New in This Task:
+
+* Creating and using **interfaces** and **types**
+* Using **TypeScript** with React components
+* Passing typed props between components
+* Using **Generics** (`useLocalStorage<T>`)
+* Type-safe React Hooks
+* Handling TypeScript compile-time errors
+* Improving code readability and maintainability
+
+Conclusion:
+
+	This task helped me understand the basics of TypeScript in React. I learned how to write type-safe code using interfaces, types, and generics. I also built a complete Expense Tracker application with authentication, expense management, filtering, notifications, and theme support while improving code quality and reducing errors.
